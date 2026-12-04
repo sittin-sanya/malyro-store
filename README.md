@@ -1,0 +1,1 @@
+# MALYRO store
